@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Timeline</title>
+<style>
+body{margin:0;font-family:Segoe UI;}
+.section{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+text-align:center;
+}
+.s1{background:#fbc2eb;}
+.s2{background:#a18cd1;}
+.s3{background:#89f7fe;}
+.s4{background:#fddb92;}
+button{padding:10px 20px;}
+</style>
+</head>
+<body>
+
+<div class="section s1">How we started.</div>
+<div class="section s2">The chaos phase.</div>
+<div class="section s3">The comfort phase.</div>
+<div class="section s4">
+Will you stay forever?<br><br>
+<button onclick="yes()">Stay</button>
+<button onclick="no()">Leave</button>
+</div>
+
+<script>
+function yes(){alert("Forever begins. I love you JPM.");}
+function no(){alert("Even then, I love you JPM.");}
+</script>
+</body>
+</html>
